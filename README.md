@@ -1,55 +1,45 @@
-# EWL Nutrition PWA
+# Easy Weight Loss Profile App
 
-![Project preview](docs/screenshots/preview.png)
+![Project preview](docs/screenshots/preview.svg)
 
-A mobile-first nutrition planner for quick day editing, product search, calendar history, profile-based macro targets and calm daily use.
+A phone-friendly weight-loss profile app for goals, daily calories and personal nutrition settings.
 
-## Demo
+## Open It
 
+- Live app: https://kaimiewl.github.io/EWL/profile/
+- Portfolio card: https://kaimiewl.github.io/#work
 - GitHub: https://github.com/KaimiEwl/ewl-nutrition-pwa
-- Live demo: https://KaimiEwl.github.io/ewl-nutrition-pwa/
-- Video: planned
-- Case notes: see `docs/architecture.md`
 
-## What it shows
+## Why It Matters
 
-This project shows product UX, Next.js app structure, local persistence and clean mobile workflows.
+This is the kind of small product surface a real user can understand quickly: enter profile details, see nutrition targets and continue through a mobile-style flow without needing a desktop dashboard.
 
 ## Features
 
-- Today screen with calories, targets and macro progress
-- Plan screen for daily food editing
-- Calendar history with compact stats
-- Profile-based macro target recalculation
-- Local persistence with a repository layer that can be replaced later
+- Mobile-first profile and goal screens
+- Daily calorie and macro target logic
+- Clean app-style layout for iOS/Android-sized screens
+- Local persistence for quick prototype use
+- Structure that can later connect to a real backend
 
-## Tech stack
+## Stack
 
-- Next.js
-- React
-- TypeScript
-- Tailwind CSS
-- localStorage
-- GitHub Pages
+Next.js, React, TypeScript, Tailwind CSS, localStorage, GitHub Pages.
 
-## Local setup
+## Run Locally
 
-```
+```bash
 npm install
 npm run dev
 ```
 
-## Verification
+## Check
 
-```
+```bash
 npm run lint
 npm run build
 ```
 
 ## Status
 
-Portfolio export. Data is local to the browser and there is no production backend in this version.
-
-## Security and cleanup
-
-This public repository is a clean portfolio export. It intentionally excludes production secrets, local databases, logs, generated media, backups, runtime folders and private deployment artifacts.
+Public portfolio export. Data is local to the browser in this version. Production secrets, logs, local databases and runtime artifacts are not included.
