@@ -1,5 +1,7 @@
 # Easy Weight Loss Profile App
 
+[![Deploy to GitHub Pages](https://github.com/KaimiEwl/ewl-nutrition-pwa/actions/workflows/pages.yml/badge.svg)](https://github.com/KaimiEwl/ewl-nutrition-pwa/actions/workflows/pages.yml)
+
 ![Project preview](docs/screenshots/preview.svg)
 
 A phone-friendly weight-loss profile app for goals, daily calories and personal nutrition settings.
